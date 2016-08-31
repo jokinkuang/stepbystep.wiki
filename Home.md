@@ -2,4 +2,4 @@
 
 ## They are using this theme
 
-1. [Step By Step](jokinkuang.github.io) (The Author)
+1. [Step By Step](jokinkuang.github.io) (The Theme Author)
